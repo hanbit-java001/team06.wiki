@@ -11,4 +11,5 @@
 * 나의 즐겨찾기 사진 정렬 : myList
 * 사진 정보 수정 : imgModify
 * 사진 삭제 : imgDelete
+* 사진 상세 : imgDetail
 * 사진을 썸네일로 변환 : imageTrans
